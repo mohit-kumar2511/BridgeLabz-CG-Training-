@@ -8,7 +8,7 @@ public class Buy_and_sell {
         for(int i=0;i<n;i++)arr[i]=sc.nextInt();
         int max=0;
         int buy=arr[0];
-        int currbuy=-1;
+        int currbuy=arr[0];
         int currsell=-1;
         for(int i=1;i<n;i++){
             if((arr[i]-buy)>max){
